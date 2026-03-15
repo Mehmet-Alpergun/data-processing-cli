@@ -4,7 +4,7 @@
   "description": "Interactive Data Processing CLI (streams + workers, no external deps)",
   "main": "src/main.js",
   "scripts": {
-    "start": "node main.js",
+    "start": "node src/main.js",
     "generate:logs": "node scripts/generate-logs.js --output workspace/logs.txt --lines 500000"
   },
   "keywords": [],
